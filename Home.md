@@ -6,10 +6,10 @@ Visão Geral
 O Home Service App é uma plataforma móvel que conecta usuários a profissionais de serviços domésticos. Nosso objetivo é facilitar a vida das pessoas, fornecendo acesso a uma variedade de profissionais para atender às necessidades de manutenção e reparo em suas residências.
 Conteúdo da Wiki
 
-    [Guia de Instalação](https://chat.openai.com/Guia-de-Instalacao.md): Instruções detalhadas sobre como configurar e executar o aplicativo em sua própria máquina.
+    [Guia de Instalação]: Instruções detalhadas sobre como configurar e executar o aplicativo em sua própria máquina.
 
-    [Documentação do Projeto](https://chat.openai.com/Documentacao-do-Projeto.md): Documentação técnica abrangente que descreve a estrutura, os componentes e os processos-chave do Home Service App.
+    [Documentação do Projeto]: Documentação técnica abrangente que descreve a estrutura, os componentes e os processos-chave do Home Service App.
 
-    [Histórico de Atualizações](https://chat.openai.com/Historico-de-Atualizacoes.md): Um registro das atualizações anteriores do aplicativo, incluindo melhorias, correções de bugs e novos recursos.
+    [Histórico de Atualizações]: Um registro das atualizações anteriores do aplicativo, incluindo melhorias, correções de bugs e novos recursos.
 
-    [FAQs](https://chat.openai.com/FAQs.md): Perguntas frequentes sobre o aplicativo, incluindo informações sobre o uso, solução de problemas e outras dúvidas comuns.
+    [FAQs]: Perguntas frequentes sobre o aplicativo, incluindo informações sobre o uso, solução de problemas e outras dúvidas comuns.
