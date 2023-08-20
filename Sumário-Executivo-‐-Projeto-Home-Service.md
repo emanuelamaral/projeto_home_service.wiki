@@ -1,5 +1,3 @@
-# Sumário Executivo do Projeto
-
 🎯 **Objetivo**
 
 O projeto Home Service tem como objetivo desenvolver um aplicativo móvel que conecta usuários a profissionais de serviços domésticos, simplificando o processo de encontrar e contratar especialistas para resolver necessidades de manutenção e reparo em residências.
