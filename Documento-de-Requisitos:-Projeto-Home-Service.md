@@ -1,63 +1,60 @@
 # Documento de Requisitos do Projeto Home Service
 
-## Introdução
+## 1. Introdução
 
-Este documento descreve os requisitos funcionais e não funcionais do projeto Home Service, que tem como objetivo o desenvolvimento de um aplicativo móvel que conecta usuários a profissionais de serviços domésticos. O aplicativo simplificará o processo de encontrar e contratar especialistas para resolver necessidades de manutenção e reparo em residências.
+### 1.1 Propósito
 
-## Requisitos Funcionais
+Este documento tem como objetivo detalhar os requisitos para o desenvolvimento do aplicativo Home Service, uma solução que busca conectar usuários a profissionais de serviços domésticos, tornando mais fácil e conveniente encontrar e contratar especialistas para resolver necessidades de manutenção e reparo em residências.
 
-### 1. Cadastro de Usuário
+### 1.2 Escopo
 
-- Os usuários devem poder se cadastrar no aplicativo, fornecendo informações como nome, endereço de e-mail e senha.
+O aplicativo permitirá que os usuários explorem, encontrem, agendem e avaliem serviços oferecidos por profissionais de diferentes áreas, como encanadores, diaristas, carpinteiros, eletricistas, entre outros. O desenvolvimento será realizado usando o framework Flutter e o armazenamento de dados será gerenciado por MySQL.
 
-### 2. Autenticação
+## 2. Requisitos Funcionais
 
-- O sistema deve permitir que os usuários façam login em suas contas usando suas credenciais.
+### 2.1 Módulo de Autenticação
 
-### 3. Pesquisa de Profissionais
+    RF01: O sistema deve permitir o cadastro de novos usuários.
+    RF02: O sistema deve permitir o login e autenticação de usuários.
+    RF03: O sistema deve fornecer uma opção de recuperação de senha.
 
-- Os usuários devem poder pesquisar profissionais com base em sua localização e no tipo de serviço desejado.
+### 2.2 Módulo de Pesquisa e Visualização de Profissionais
 
-### 4. Visualização de Perfis de Profissionais
+    RF04: Os usuários devem poder pesquisar profissionais com base em sua localização.
+    RF05: Os usuários devem poder pesquisar profissionais por tipo de serviço desejado.
+    RF06: Os usuários devem poder visualizar perfis detalhados de profissionais, incluindo experiência, avaliações e preços.
 
-- Os usuários devem poder visualizar informações detalhadas sobre os perfis dos profissionais, incluindo experiência, avaliações de clientes anteriores e preços.
+### 2.3 Módulo de Agendamento de Serviços
 
-### 5. Agendamento de Serviços
+    RF07: Os usuários devem poder agendar serviços diretamente pelo aplicativo.
+    RF08: Os usuários devem poder escolher datas e horários disponíveis para agendamento.
+    RF09: O sistema deve enviar notificações de confirmação de agendamento aos usuários e profissionais.
 
-- Os usuários devem poder agendar serviços diretamente pelo aplicativo, escolhendo datas e horários disponíveis.
+### 2.4 Módulo de Avaliações e Comentários
 
-### 6. Avaliações e Comentários
+    RF10: Os clientes devem poder avaliar os serviços prestados pelos profissionais.
+    RF11: Os clientes devem poder deixar comentários sobre os serviços.
+    RF12: Os profissionais devem poder responder aos comentários e avaliações dos clientes.
 
-- Os clientes devem poder avaliar os serviços prestados pelos profissionais e deixar comentários.
+## 3. Requisitos Não Funcionais
 
-### 7. Notificações
+### 3.1 Usabilidade
 
-- O sistema deve enviar notificações aos usuários para confirmar agendamentos, informar sobre atualizações de serviço e outras comunicações relevantes.
+    RNF01: A interface do aplicativo deve ser intuitiva e fácil de usar.
+    RNF02: O design deve ser responsivo, adaptando-se a diferentes tamanhos de tela.
 
-## Requisitos Não Funcionais
+### 3.2 Segurança
 
-### 1. Usabilidade
+    RNF03: As informações dos usuários, incluindo dados pessoais e de pagamento, devem ser armazenadas de forma segura.
+    RNF04: O sistema deve garantir a privacidade e proteção dos dados dos usuários.
 
-- O aplicativo deve ser fácil de usar e ter uma interface de usuário intuitiva.
+### 3.3 Desempenho
 
-### 2. Desempenho
+    RNF05: O aplicativo deve ter tempos de resposta rápidos, mesmo com muitos usuários simultâneos.
+    RNF06: O sistema deve ser otimizado para uso eficiente de recursos de hardware.
 
-- O aplicativo deve ser responsivo e não deve apresentar atrasos significativos.
+## 4. Conclusão
 
-### 3. Segurança
-
-- O sistema deve garantir a segurança das informações dos usuários, incluindo dados pessoais e de pagamento.
-
-### 4. Confiabilidade
-
-- O aplicativo deve ser confiável e estar disponível para uso quando os usuários precisarem.
-
-### 5. Integração com Serviços de Terceiros
-
-- O aplicativo deve ser capaz de integrar-se com serviços de mapas, como a API do Google Maps, para exibir a localização dos profissionais.
-
-## Considerações Finais
-
-Este documento de requisitos servirá como base para o desenvolvimento do projeto Home Service. À medida que o projeto avança, podem ocorrer ajustes nos requisitos à medida que novas informações e necessidades surgem. A equipe de desenvolvimento está comprometida em fornecer um aplicativo que atenda às expectativas dos usuários e ofereça uma experiência de alta qualidade.
+Este documento serve como um guia para o desenvolvimento do aplicativo Home Service. Os requisitos aqui listados devem ser validados e refinados conforme o projeto avança, garantindo que a solução final atenda às expectativas e necessidades dos usuários.
 
 [![Home Service Logo](app_logo.png)](https://github.com/seu-usuario/home-service-app)
