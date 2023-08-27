@@ -1,40 +1,43 @@
+# Sumário Executivo do Projeto
+
 🎯 **Objetivo**
 
 O projeto Home Service tem como objetivo desenvolver um aplicativo móvel que conecta usuários a profissionais de serviços domésticos, simplificando o processo de encontrar e contratar especialistas para resolver necessidades de manutenção e reparo em residências.
 
 📊 **Metodologia**
 
-Utilizaremos uma abordagem ágil de desenvolvimento de software para garantir a entrega eficiente de funcionalidades e a qualidade do aplicativo. A metodologia incluirá as seguintes etapas:
-
-1. **Análise de Requisitos:** Compreensão aprofundada das necessidades dos usuários e dos requisitos do aplicativo.
-
-2. **Design de Interface:** Criação de uma interface de usuário intuitiva e atraente.
-
-3. **Desenvolvimento:** Implementação das funcionalidades principais e integração com banco de dados.
-
-4. **Testes e Qualidade:** Realização de testes rigorosos para garantir que o aplicativo seja confiável e seguro.
-
-5. **Lançamento e Avaliação:** Lançamento da versão inicial do aplicativo e coleta de feedback dos usuários para futuras melhorias.
+Utilizaremos uma abordagem ágil de desenvolvimento de software para garantir a entrega eficiente de funcionalidades e a qualidade do aplicativo. A metodologia incluirá a divisão do projeto em sprints. Cada sprint abordará uma parte específica do projeto, com objetivos claros e entregas definidas.
 
 📅 **Cronograma Proposto**
 
-- **20/08 - 02/09:** Análise de Requisitos e Definição do Escopo do Projeto.
+**Sprint 1 - 20/08 a 02/09 (2 semanas)**
+- Análise de Requisitos e Definição do Escopo do Projeto.
 
-- **03/09 - 17/09:** Design de Interface e Prototipação.
+**Sprint 2 - 03/09 a 17/09 (2 semanas)**
+- Design de Interface e Prototipação.
 
-- **18/09 - 30/09:** Desenvolvimento da Interface de Usuário.
+**Sprint 3 - 18/09 a 30/09 (2 semanas)**
+- Desenvolvimento da Interface de Usuário.
 
-- **01/10 - 14/10:** Desenvolvimento das Funcionalidades Principais.
+**Sprint 4 - 01/10 a 14/10 (2 semanas)**
+- Desenvolvimento das Funcionalidades Principais.
 
-- **15/10 - 28/10:** Integração com Banco de Dados e Testes.
+**Sprint 5 - 15/10 a 28/10 (2 semanas)**
+- Integração com Banco de Dados e Testes.
 
-- **29/10 - 11/11:** Testes e Qualidade.
+**Sprint 6 - 29/10 a 11/11 (2 semanas)**
+- Testes e Qualidade.
 
-- **12/11 - 25/11:** Lançamento da Versão Inicial e Coleta de Feedback.
+**Sprint 7 - 12/11 a 25/11 (2 semanas)**
+- Lançamento da Versão Inicial e Coleta de Feedback.
 
-- **26/11 - 02/12:** Avaliação do Feedback e Planejamento para Melhorias Futuras.
+**Sprint 8 - 26/11 a 02/12 (1 semana)**
+- Avaliação do Feedback e Planejamento para Melhorias Futuras.
 
-Este cronograma é uma estimativa e pode estar sujeito a ajustes conforme o progresso do projeto. Estamos comprometidos em entregar um aplicativo de alta qualidade que atenda às expectativas dos usuários.
+**Duração Total das Sprints: 15 semanas**
+**Número Total de Sprints: 8**
+
+Este cronograma é uma estimativa e pode estar sujeito a ajustes conforme o progresso do projeto. Cada sprint tem objetivos específicos a serem alcançados, permitindo um desenvolvimento iterativo e focado na entrega de valor aos usuários.
 
 ✨ **Agradecimento**
 
